@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pydantic-settings
+python-multipart
+passlib[argon2]
+python-jose
+pandas
+requests
+apscheduler
